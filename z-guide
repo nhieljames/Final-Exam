@@ -1,0 +1,32 @@
+esti-cgms/
+├── index.php                  ← Auto-redirects to login/dashboard
+├── login.php                  ← Login page
+├── logout.php                 ← Session destroyer
+├── dashboard.php              ← Admin dashboard with stats
+├── students.php               ← Student management (CRUD)
+├── subjects.php               ← Subject management (CRUD)
+├── classes.php                ← Class & Section management
+├── departments.php            ← Department management
+├── faculty.php                ← Faculty management
+│
+├── includes/
+│   ├── config.php             ← DB connection (PDO) + constants
+│   ├── auth.php               ← Login/logout/session helpers
+│   ├── header.php             ← Shared HTML header + sidebar
+│   └── footer.php             ← Shared HTML footer
+│
+├── api/
+│   ├── students.php           ← JSON CRUD API for students
+│   ├── subjects.php           ← JSON CRUD API for subjects
+│   ├── faculty.php            ← JSON CRUD API for faculty
+│   ├── departments.php        ← JSON CRUD API for departments
+│   └── classes.php            ← JSON CRUD API for classes
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css          ← All styles
+│   └── js/
+│       └── main.js            ← Modals, search, AJAX, toast
+│
+└── database/
+    └── esti_cgms.sql          ← Full database schema + seed data
